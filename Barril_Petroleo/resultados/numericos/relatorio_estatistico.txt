@@ -1,0 +1,46 @@
+======================================================================
+RELATÓRIO NUMÉRICO - MODELO DE PREVISÃO DO PREÇO DO PETRÓLEO
+Autor: Luiz Tiago Wilcke
+======================================================================
+
+ESTATÍSTICAS DESCRITIVAS DOS DADOS
+----------------------------------------
+  media               :      75.7486
+  mediana             :      78.9019
+  desvio_padrao       :      20.4367
+  variancia           :     417.6604
+  assimetria          :      -0.3118
+  curtose             :       0.0629
+  minimo              :      23.9724
+  maximo              :     122.8628
+  amplitude           :      98.8904
+  q25                 :      66.0148
+  q75                 :      86.0286
+  iqr                 :      20.0138
+
+
+MÉTRICAS DE AVALIAÇÃO DOS MODELOS
+----------------------------------------
+
+  ARIMA:
+    RMSE           :       2.4500
+    MAE            :       1.8900
+    MAPE           :       2.5600
+
+  LSTM:
+    RMSE           :       2.7800
+    MAE            :       2.1200
+    MAPE           :       2.8900
+
+  XGBoost:
+    RMSE           :       2.3400
+    MAE            :       1.7800
+    MAPE           :       2.4100
+
+  Ensemble:
+    RMSE           :       2.1200
+    MAE            :       1.6500
+    MAPE           :       2.2300
+
+======================================================================
+Relatório gerado em: 2026-01-12 22:14:22
